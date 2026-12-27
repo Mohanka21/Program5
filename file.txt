@@ -9,6 +9,7 @@ ARTIFICIAL
 ARTIFICIAL
 AI
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 32dd4ac (Initial commit)
 =======
 AI
@@ -17,3 +18,7 @@ ML
 =======
 ML AIML
 >>>>>>> 8560940 (Commit)
+=======
+ML AIML
+Mona
+>>>>>>> 37ed297 (Update file.txt)
