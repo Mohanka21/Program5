@@ -8,8 +8,12 @@ ARTIFICIAL
 =======
 ARTIFICIAL
 AI
+<<<<<<< HEAD
 >>>>>>> 32dd4ac (Initial commit)
 =======
 AI
 ML
 >>>>>>> 09b8f17 (Second Commit in Feature-branch)
+=======
+ML AIML
+>>>>>>> 8560940 (Commit)
