@@ -3,8 +3,13 @@
 Mohankaaaa
 =======
 ARTIFICIAL
+<<<<<<< HEAD
 >>>>>>> 9e290a7 (Second Commit)
 =======
 ARTIFICIAL
 AI
 >>>>>>> 32dd4ac (Initial commit)
+=======
+AI
+ML
+>>>>>>> 09b8f17 (Second Commit in Feature-branch)
