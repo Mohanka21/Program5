@@ -1,5 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 Mohankaaaa
 =======
 ARTIFICIAL
 >>>>>>> 9e290a7 (Second Commit)
+=======
+ARTIFICIAL
+AI
+>>>>>>> 32dd4ac (Initial commit)
